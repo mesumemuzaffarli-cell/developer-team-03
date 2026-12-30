@@ -1,6 +1,6 @@
 # Developer Team 03
 
-Salam! Bu, komandamızın ilk ortaq repository-sidir. Burada Git və GitHub ilə birlikdə işləməyi öyrənirik: hərə öz branch-ində çalışır, dəyişikliklər isə yoxlanıldıqdan sonra main-ə əlavə olunur.
+Salam. Bu, komandamızın ilk ortaq repository-sidir. Burada Git və GitHub ilə birlikdə işləməyi öyrənirik: hərə öz branch-ində çalışır, dəyişikliklər isə yoxlanıldıqdan sonra main-ə əlavə olunur.
 
 ## Komanda
 
