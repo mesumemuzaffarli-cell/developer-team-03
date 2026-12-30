@@ -15,3 +15,6 @@ Salam! Bu, komandamızın ilk ortaq repository-sidir. Burada Git və GitHub ilə
 - `goals.md`: öyrənmək istədiklərimiz
 - `project-ideas.md`: layihə ideyalarımız
 - `team-rules.md`: birlikdə işləmə qaydalarımız
+## Necə işləyirik
+
+Hər üzv öz branch-ində işləyir və Pull Request açır. Başqa üzv yoxladıqdan sonra dəyişiklik main-ə birləşdirilir.
