@@ -26,3 +26,7 @@ Our team consists of four members working together to improve our Git and GitHub
 - [Aydan Məmmədli](https://github.com/aydaan)
 - [Fidan Məmmədova](https://github.com/fidan1864)
 - [Nigar Veyisova](https://github.com/nigarveyisova)
+
+## Team Collaboration
+
+Each team member works on a separate Git branch and contributes to the repository through commits and pull requests. Team members also review each other's pull requests before merging changes into the main branch.
